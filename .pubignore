@@ -1,0 +1,12 @@
+.dart_tool/
+build/
+pubspec.lock
+.metadata
+*.iml
+android/local.properties
+android/*.iml
+example/.dart_tool/
+example/pubspec.lock
+example/.idea/
+example/android/local.properties
+example/android/*.iml
